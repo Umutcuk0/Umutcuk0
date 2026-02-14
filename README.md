@@ -1,16 +1,20 @@
-## Hi there 👋
+# Erhan Umut Öztürk
+Unity Gameplay & Systems Developer | C# | Mobile & PC
 
-<!--
-**Umutcuk0/Umutcuk0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Unity developer focused on building structured, scalable, and design-oriented gameplay systems.
 
-Here are some ideas to get you started:
+My work centers around gameplay mechanics, reusable systems, and clean C# architecture for both mobile and PC projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Core Areas
+- Gameplay Systems Development
+- Skill Tree Architecture
+- Combat & Shooting Mechanics
+- Grid / Turn-Based Systems
+- Save & Load (JSON-based)
+- UI-Integrated Mechanics
+- Mobile Optimization
+- Code Refactoring & System Structuring
+
+## 🧠 Development Philosophy
+I focus on writing maintainable, modular, and performance-aware systems.  
+My goal is not just to make things work — but to make them scalable and extendable.
